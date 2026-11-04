@@ -5,6 +5,7 @@ def configmap = [
     component: 'catalogue'
 ]
 
+
 if (env.BRANCH_NAME != 'main') {
     nodejsEKSpipeline(configmap)
 } else {
