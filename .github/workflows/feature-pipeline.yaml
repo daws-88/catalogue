@@ -3,7 +3,7 @@ on: [push]
 
 jobs:
   feature-pipeline:
-    uses: daws-88s/workflows/.github/workflows/feature-nodejs-pipeline.yaml@main
+    uses: daws-88/workflows/.github/workflows/feature-nodejs-pipeline.yaml@main
     with:
       project: roboshop
       component: catalogue
