@@ -1,5 +1,5 @@
 name: feature-pipeline
-on: [push]
+on: [push] # main branch
 
 jobs:
   feature-pipeline:
